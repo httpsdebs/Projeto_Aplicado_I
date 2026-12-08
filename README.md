@@ -1,34 +1,35 @@
-# Projeto Aplicado I - Detecção de Fraudes em Transações de Cartão de Crédito
+# Detecção de fraudes em transações de cartão
 
-O projeto tem como objetivo desenvolver um modelo preditivo capaz de detectar fraudes em transações financeiras, 
-simulando o contexto do Banco Itaú. Foram aplicadas técnicas de Ciência de Dados, incluindo análise exploratória, 
-balanceamento de classes (SMOTE) e modelagem supervisionada com Random Forest.
+Projeto aplicado do Mackenzie que classifica transações de cartão com aprendizado supervisionado.
 
-## 📁 Estrutura do Repositório
+## O que faz
 
-- `data/` – Arquivos de dados tratados e compactados (.csv via Git LFS)
-- `scripts/` – Scripts Python utilizados no projeto
-- `docs/` – Documentação técnica e relatório final
-- `README.md` – Descrição do projeto, integrantes e instruções de uso
+- Explora os dados e a distribuição das classes.
+- Analisa 284.807 transações, das quais aproximadamente 0,17% são fraudes.
+- Aplica SMOTE para balanceamento e avalia modelos de classificação, incluindo Random Forest.
 
-## Link da Apresentação
+## Tecnologias
 
-https://www.youtube.com/watch?v=cSnMEPGrhTU
+Python, Jupyter, pandas, scikit-learn e imbalanced-learn.
 
-## Principais Resultados
-O modelo Random Forest, após balanceamento com SMOTE, alcançou:
-- **AUC-ROC:** 0.98  
-- **Recall (fraudes):** 0.92  
-Esses resultados demonstram alto desempenho e potencial de aplicação em produção.
+## Como abrir ou rodar
 
-## 👥 Integrantes do Projeto
+Instale as dependências com `pip install -r requirements.txt`. Obtenha `data/creditcard.csv` pelo Git LFS e rode o [notebook](scripts/main.ipynb) a partir de `scripts/`.
 
-- Déborah Silvério Alves Morales – RA 10728563
-- Diógenes Nimário de Araújo Pereira – RA 10424898
-- Lucas Iglezias dos Anjos – RA 10433522
-- Luiz Benlardi Neto – RA 10724617
+### Resultados reportados
 
-## Como visualizar
-O notebook com a análise e modelagem pode ser acessado em:
-- [`scripts/main.ipynb`](scripts/main.ipynb)
+O README original registra AUC-ROC de **0,98** e recall de **0,92** para a classe de fraude. A precisão do Random Forest não consta no README original.
 
+## Fontes e créditos
+
+O notebook lê `data/creditcard.csv`. A origem da base precisa ser confirmada.
+
+- Déborah Silvério Alves Morales
+- Diógenes Nimário de Araújo Pereira
+- Lucas Iglezias dos Anjos
+- Luiz Benlardi Neto
+- [Apresentação](https://www.youtube.com/watch?v=cSnMEPGrhTU)
+
+## Licença
+
+Licença a definir.
