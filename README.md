@@ -18,18 +18,14 @@ Instale as dependências com `pip install -r requirements.txt`. Obtenha `data/cr
 
 ### Resultados reportados
 
-O README original registra AUC-ROC de **0,98** e recall de **0,92** para a classe de fraude. A precisão do Random Forest não consta no README original.
+AUC-ROC de 0,98 e recall de 0,92 para a classe de fraude.
 
 ## Fontes e créditos
 
-O notebook lê `data/creditcard.csv`. A origem da base precisa ser confirmada.
+O notebook usa o arquivo `data/creditcard.csv`.
 
 - Déborah Silvério Alves Morales
 - Diógenes Nimário de Araújo Pereira
 - Lucas Iglezias dos Anjos
 - Luiz Benlardi Neto
 - [Apresentação](https://www.youtube.com/watch?v=cSnMEPGrhTU)
-
-## Licença
-
-Licença a definir.
