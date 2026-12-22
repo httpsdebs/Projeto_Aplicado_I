@@ -1,6 +1,21 @@
-# Detecção de fraudes em transações de cartão
+![Detecção de fraudes — Projeto Aplicado I · Mackenzie](./assets/cover.svg)
 
-Projeto aplicado do Mackenzie que classifica transações de cartão com aprendizado supervisionado.
+# Detecção de fraudes
+
+**[Demonstração ao vivo (GitHub Pages)](https://httpsdebs.github.io/Projeto_Aplicado_I/)**
+
+## O que é
+
+Estudo de classificação de fraudes em 284.807 transações de cartão.<br>
+Veja como a regressão logística se saiu diante de classes desbalanceadas.
+
+## Tecnologias
+
+Python, pandas, scikit-learn, Jupyter.
+
+## Execução local
+
+Na raiz do repositório, execute `python3 -m http.server 8000` e abra [localhost:8000](http://localhost:8000/).
 
 ## O que faz
 
@@ -8,17 +23,13 @@ Projeto aplicado do Mackenzie que classifica transações de cartão com aprendi
 - Analisa 284.807 transações, das quais aproximadamente 0,17% são fraudes.
 - Aplica SMOTE para balanceamento e avalia modelos de classificação, incluindo Random Forest.
 
-## Tecnologias
-
-Python, Jupyter, pandas, scikit-learn e imbalanced-learn.
-
 ## Como abrir ou rodar
 
 Instale as dependências com `pip install -r requirements.txt`. Obtenha `data/creditcard.csv` pelo Git LFS e rode o [notebook](scripts/main.ipynb) a partir de `scripts/`.
 
 ### Resultados reportados
 
-AUC-ROC de 0,98 e recall de 0,92 para a classe de fraude.
+Na saída salva da regressão logística, a AUC-ROC foi de 0,9587 e o recall da classe de fraude foi de 60,81%.
 
 ## Fontes e créditos
 
