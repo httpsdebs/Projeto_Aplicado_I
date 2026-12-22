@@ -12,14 +12,14 @@
 <header id="titulo">
   <small>Mackenzie / Projeto Aplicado I · 2025</small>
   <h1>Detecção de fraudes em cartões de crédito</h1>
-  <p id="contexto">Em 284.807 transações, apenas 492 eram fraudes. Um sistema que aprovasse tudo acertaria mais de 99% das vezes e deixaria passar todas as fraudes.</p>
+  <p id="contexto">Havia 492 fraudes entre 284.807 transações. Aprovar todas as compras daria mais de 99% de acerto e deixaria passar cada uma dessas fraudes.</p>
   <nav><a href="#resultados">Ver resultados ↓</a>
-  <a href="https://github.com/httpsdebs/Projeto_Aplicado_I/blob/main/scripts/main.ipynb">Abrir notebook ↗</a></nav>
+  <a href="https://github.com/httpsdebs/Projeto_Aplicado_I/blob/main/scripts/main.ipynb">Abrir notebook</a></nav>
 </header>
 <section id="problema">
   <small>01 / Pergunta</small>
   <h2>Quantas fraudes conseguimos identificar?</h2>
-  <p>O recall mede a parcela das fraudes detectadas. A precisão responde a outra pergunta importante para quem analisa alertas. Quantas transações sinalizadas eram de fato fraudulentas?</p>
+  <p>O recall mostra quantas fraudes o modelo detectou entre as 148 do teste. A precisão olha para os 105 alertas e mede quantos correspondiam a fraudes.</p>
 </section>
 <section id="dataset">
   <small>02 / Método</small>
@@ -50,7 +50,7 @@
 </section>
 <section id="execucao">
   <small>04 / Reprodução</small>
-  <h2>Explore a análise</h2>
+  <h2>Como reproduzir o teste</h2>
   <p>Com Git LFS instalado, abra o repositório clonado e execute os comandos abaixo. Em seguida, abra scripts/main.ipynb no Jupyter e execute as células em ordem.</p>
   <pre><code>git lfs pull
 python -m pip install -r requirements.txt</code></pre>

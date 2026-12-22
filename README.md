@@ -1,33 +1,17 @@
-![Detecção de fraudes — Projeto Aplicado I · Mackenzie](./assets/cover.svg)
+![Detecção de fraudes — Regressão logística   /   148 fraudes no teste](./assets/cover.svg)
 
 # Detecção de fraudes
 
-**[Demonstração ao vivo (GitHub Pages)](https://httpsdebs.github.io/Projeto_Aplicado_I/)**
+Das 148 fraudes no conjunto de teste, o modelo identificou 90. Ao rolar, os gráficos e o código mostram como chegamos ao recall de 60,81% e à AUC-ROC de 0,9587.
 
-## O que é
-
-Estudo de classificação de fraudes em 284.807 transações de cartão.<br>
-Veja como a regressão logística se saiu diante de classes desbalanceadas.
-
-## Interação
-
-Role o estudo para aproximar as etapas e os resultados em perspectiva. Uma máscara revela o código e o gráfico das 148 fraudes do conjunto de teste.
-
-## Tecnologias
+**[Abrir no GitHub Pages](https://httpsdebs.github.io/Projeto_Aplicado_I/)**
 
 Python, pandas, scikit-learn, Jupyter.
 
-## Execução local
+Para testar, rode `python3 -m http.server 8000` na raiz e abra [localhost:8000](http://localhost:8000/).
 
-Na raiz do repositório, execute `python3 -m http.server 8000` e abra [localhost:8000](http://localhost:8000/).
+## Reprodução da análise
 
-## O que faz
-
-- Explora os dados e a distribuição das classes.
-- Analisa 284.807 transações, das quais aproximadamente 0,17% são fraudes.
-- Aplica SMOTE para balanceamento e avalia modelos de classificação, incluindo Random Forest.
-
-## Como abrir ou rodar
 
 Instale as dependências com `pip install -r requirements.txt`. Obtenha `data/creditcard.csv` pelo Git LFS e rode o [notebook](scripts/main.ipynb) a partir de `scripts/`.
 
