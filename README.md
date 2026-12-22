@@ -9,6 +9,10 @@
 Estudo de classificação de fraudes em 284.807 transações de cartão.<br>
 Veja como a regressão logística se saiu diante de classes desbalanceadas.
 
+## Interação
+
+Role o estudo para aproximar as etapas e os resultados em perspectiva. Uma máscara revela o código e o gráfico das 148 fraudes do conjunto de teste.
+
 ## Tecnologias
 
 Python, pandas, scikit-learn, Jupyter.

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Detecção de fraudes · Projeto Aplicado I</title>
 <link rel="stylesheet" href="estudo.css">
+<script defer src="camadas.js"></script>
 </head>
 <body>
 <main>
@@ -41,6 +42,10 @@
     <article>Precisão<b>85,71%</b>15 dos 105 alertas eram falsos.</article>
     <article>AUC-ROC<b>0,9587</b>Separação entre classes ao variar o limiar.</article>
   </div>
+  <figure class="chart">
+    <figcaption>Das 148 fraudes no teste, 90 geraram alerta e 58 passaram sem alerta.</figcaption>
+    <div class="fractions" aria-hidden="true"><span>90</span><span>58</span></div>
+  </figure>
   <p>Resultados salvos no notebook para 85.443 transações de teste. O ajuste da escala usou a base inteira antes da divisão. Para uma avaliação independente, o próximo passo é ajustar a escala apenas no treino e repetir o teste.</p>
 </section>
 <section id="execucao">
